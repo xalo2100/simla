@@ -1,0 +1,28 @@
+# === Core repo/source ===
+REPO_URL="https://github.com/tu-org/saas-simla-starter.git"
+
+# === Backend (.env) ===
+PORT="4000"
+CORS_ORIGIN="http://localhost:3000"
+DB_HOST="localhost"
+DB_PORT="5432"
+DB_NAME="simla"
+DB_USER="simla"
+DB_PASS="simla"
+JWT_SECRET="change_me_please"
+SUBS_ENABLED="true"
+TRIAL_DAYS="7"
+SUBS_GRACE_DAYS="3"
+
+# IA
+LLM_PROVIDER="mock"        # mock | openai
+OPENAI_API_KEY=""
+OPENAI_MODEL="gpt-4o-mini"
+
+# Seed admin
+ADMIN_EMAIL="admin@simla.local"
+ADMIN_PASSWORD="admin123"
+
+# === Frontend (.env.local) ===
+NEXT_PUBLIC_API_URL="http://localhost:4000"
+NEXT_PUBLIC_WS_URL="http://localhost:4000"

@@ -1,0 +1,22 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app/backend",
+        "message": [
+          "npm run build"
+        ]
+      }
+    },
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app/frontend",
+        "message": [
+          "npm run build"
+        ]
+      }
+    }
+  ]
+}
